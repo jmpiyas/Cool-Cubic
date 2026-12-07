@@ -1,0 +1,2 @@
+# Cool-Cubic
+Cubic Calculator
